@@ -3,13 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>mybusiness · Skills de IA e mini-cursos</title>
+  <title>mybusiness · Newsletter semanal de IA pro seu negócio</title>
   <meta name="description" content="Newsletter semanal com usos práticos de IA para o seu negócio, mais skills de IA e mini-cursos. Grátis.">
+  <link rel="canonical" href="https://mybusiness.ia.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="mybusiness">
+  <meta property="og:title" content="mybusiness · Newsletter semanal de IA pro seu negócio">
+  <meta property="og:description" content="Toda semana, um email curto: um jeito prático de usar IA no seu negócio e um pedido pronto pra copiar. Grátis.">
+  <meta property="og:url" content="https://mybusiness.ia.br/">
+  <meta property="og:image" content="https://mybusiness.ia.br/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="mybusiness: IA que trabalha pro seu negócio. Newsletter semanal grátis.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/png" href="img/logo-arco.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Fontes no próprio site (mesmo padrão do curso): as 2 do topo são pré-carregadas. -->
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/saira-condensed-latin-800-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -40,13 +53,41 @@
         <div class="hero-form" id="hero-form"></div>
         <div class="hero-status" role="note">
           <span class="pulse" aria-hidden="true"></span>
-          <span><strong>Skills e mini-cursos em produção.</strong> Assinante fica sabendo primeiro.<span data-needs-showcase> <a href="#vitrine">Ver o que vem aí</a></span></span>
+          <span><strong>Minicurso grátis no ar: Skills de IA.</strong> Aulas curtas e animadas, de 3 a 4 minutos. <a href="/cursos/skills">Assistir agora</a></span>
         </div>
        </div>
         <picture class="hero-logo">
           <source type="image/webp" srcset="img/logo-arco.webp">
           <img src="img/logo-arco.png" alt="MYBUSINESS" width="848" height="504" fetchpriority="high">
         </picture>
+      </div>
+    </section>
+
+    <!-- MINICURSO (aulas + skills vêm de /cursos/aulas.js; pagas em config.js) -->
+    <section class="course" id="minicurso" aria-labelledby="minicurso-title">
+      <div class="wrap">
+        <div class="course-head">
+          <p class="eyebrow">Minicurso grátis</p>
+          <h2 id="minicurso-title">Skills de IA: ensine uma vez, <span class="accent">use sempre.</span></h2>
+          <p class="course-lede">Aulas curtas e animadas, lado a lado em dois assistentes. Em poucos minutos você entende o que é uma skill, cria a sua conversando e instala uma pronta.</p>
+          <a class="btn btn-primary" href="/cursos/skills">Começar a aula 1</a>
+        </div>
+
+        <ol class="lessons" id="lessons" aria-label="Aulas do minicurso"></ol>
+
+        <div class="paid-box" id="paid-box" hidden>
+          <div class="paid-copy">
+            <p class="paid-title">Aulas pagas · em breve</p>
+            <p class="paid-text" id="paid-text"></p>
+          </div>
+          <div class="paid-form" id="paid-form"></div>
+        </div>
+
+        <div class="skills-head">
+          <h3>Skills prontas pra copiar</h3>
+          <a class="text-link" href="/cursos/skills#skills">Ver todas no minicurso</a>
+        </div>
+        <div class="skill-cards" id="skill-cards"></div>
       </div>
     </section>
 
@@ -94,5 +135,7 @@
   <script src="config.js"></script>
   <script src="shared.js"></script>
   <script src="app.js"></script>
+  <script src="/cursos/aulas.js"></script>
+  <script src="home-curso.js"></script>
 </body>
 </html>

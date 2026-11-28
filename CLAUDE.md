@@ -9,10 +9,13 @@ o build da Vercel É o `scripts/check.sh` — se ele falhar, nada é publicado. 
 - Produtos, preços, links, contato e endpoints moram SÓ em `public/config.js`. Não espalhar dados no HTML.
 - `SHOW_SHOWCASE: false` enquanto os produtos forem exemplos. Só ligar com produto real.
 - Novo domínio externo (fonte, script, API) exige atualizar a CSP em `vercel.json`, senão quebra em produção.
+- Fontes moram em `public/fonts` (`/fonts/fonts.css`); nada de Google Fonts. Prévia de link: `og.html` → `public/img/og.png`
+  (gerar com `make_og.js` da skill landing-page). `robots.txt`/`sitemap.xml` em `public/`.
 - NUNCA colocar no código do site link direto de arquivo pago (Google Drive, .zip, .pdf).
   Produto pago: compra pelo checkout (Stripe Payment Link); entrega só na área logada, por link
   temporário gerado depois de o pagamento ser confirmado. Nada pago em `public/` nem no repo.
   (Regra alterada com OK do Luis em 28/11/2026 por causa do plano vitalício.)
+  Exceção: skill GRÁTIS em `public/downloads/gratis/<id>.zip` (só .zip, nunca a pasta-fonte com SKILL.md).
 - Chave secreta do Stripe (sk_/rk_/whsec_) NUNCA no site; o site só usa Payment Link. check.sh bloqueia.
 - Login do minicurso: Supabase Auth no projeto "mybusiness", NUNCA no `mypan2` (lá vivem os usuários
   do app mypan). Liga/desliga em `config.js` › `COURSE_AUTH.ENABLED`.
