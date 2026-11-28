@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenRepo: repositórios grátis do GitHub · mybusiness</title>
+  <meta name="description" content="Repositórios grátis e de licença aberta do GitHub que a mybusiness usa: nome, assunto, pra que serve e o link. Não sabe usar? Tem curso.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="/img/logo-arco.png">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/saira-condensed-latin-800-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-mono-latin-500-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/openrepo.css">
+  <script src="/config.js" defer></script>
+  <script src="/shared.js" defer></script>
+  <script src="/openrepo.js" defer></script>
+</head>
+<body class="openrepo">
+  <a class="skip" href="#lista">Pular para a lista</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="mybusiness, início"><span class="wordmark">MYBUSINESS</span></a>
+      <nav aria-label="Principal" class="or-nav">
+        <a class="nav-link" href="/cursos/skills">Minicurso</a>
+        <a class="nav-link" href="/openrepo" aria-current="page">OpenRepo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="or-hero">
+      <div class="wrap">
+        <p class="eyebrow">OpenRepo · grátis</p>
+        <h1>Repositórios grátis <span class="accent">que a gente usa.</span></h1>
+        <p class="lede">Ferramentas abertas do GitHub, com licença livre e testadas aqui. Nome, assunto, pra que serve e o link.</p>
+      </div>
+    </section>
+
+    <!-- Aviso: não sabe usar? Faça o curso (módulo pago) -->
+    <section class="or-cta" aria-labelledby="or-cta-t">
+      <div class="wrap">
+        <div class="or-cta-card">
+          <div class="or-cta-text">
+            <p class="or-cta-t" id="or-cta-t">Não sabe instalar ou usar?</p>
+            <p class="or-cta-s">Faça o curso. O minicurso grátis explica skills, conectores e plugins. O módulo pago ensina a instalar e usar esses repositórios, passo a passo.</p>
+            <a class="btn-out" href="/cursos/skills">Ver o minicurso grátis</a>
+          </div>
+          <div class="or-paid" id="or-paid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="or-list" id="lista" aria-labelledby="or-list-t" tabindex="-1">
+      <div class="wrap">
+        <h2 id="or-list-t" class="or-h2">A lista</h2>
+        <div class="or-tools">
+          <label class="or-search-label" for="or-q">Buscar por nome ou função</label>
+          <input class="or-search" id="or-q" type="search" placeholder="ex.: teste, fonte, banco" autocomplete="off" aria-describedby="or-count">
+          <div class="chips" id="or-chips" role="group" aria-label="Filtrar por assunto"></div>
+        </div>
+        <p class="or-count" id="or-count" aria-live="polite"></p>
+        <table class="or-table">
+          <caption class="hp">Repositórios grátis do GitHub</caption>
+          <thead>
+            <tr><th scope="col">Nome</th><th scope="col">Assunto</th><th scope="col">Função</th><th scope="col">Licença</th><th scope="col">Link</th></tr>
+          </thead>
+          <tbody id="or-body"></tbody>
+        </table>
+        <p class="or-empty" id="or-empty" hidden>Nada encontrado com essa busca. Tente outra palavra ou volte pra “Todos”.</p>
+      </div>
+    </section>
+
+    <section class="or-rules" aria-labelledby="or-rules-t">
+      <div class="wrap">
+        <h2 id="or-rules-t" class="or-h2">Como um repositório entra aqui</h2>
+        <ul class="or-rules-list">
+          <li><strong>Licença aberta.</strong> MIT, Apache, BSD, GPL e parecidas. Repositório público <em>sem</em> licença não é grátis: por lei, todos os direitos continuam do autor.</li>
+          <li><strong>Ativo.</strong> Teve atualização nos últimos 12 meses.</li>
+          <li><strong>Usado ou testado por nós.</strong> Nada de lista copiada da internet.</li>
+        </ul>
+        <p class="or-verified">Licenças e atividade conferidas no GitHub em <span data-or-date></span>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> mybusiness</span>
+      <span class="footer-links">
+        <a href="/privacidade">Privacidade</a>
+        <a href="/">Início</a>
+      </span>
+    </div>
+    <div class="wrap">
+      <p class="disclaimer">Links pra projetos de terceiros. Cada um tem a sua licença: leia antes de usar. A mybusiness não tem afiliação com os autores.</p>
+    </div>
+  </footer>
+</body>
+</html>

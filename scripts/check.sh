@@ -21,4 +21,14 @@ if grep -q 'ENABLED: true' public/config.js; then
     echo "BLOQUEADO: login ligado mas o texto das aulas ainda está em public/cursos/aulas.js (conteúdo trancado vazando)"; fail=1
   fi
 fi
+# OpenRepo: todo repo precisa dos campos e de licença aberta (repo sem licença não é grátis).
+if command -v node >/dev/null 2>&1; then
+  node -e '
+    const w = {}; new Function("window", require("fs").readFileSync("public/config.js", "utf8"))(w);
+    const ok = /^(MIT|Apache-2\.0|BSD-[23]-Clause|[AL]?GPL-[23]\.0(-only|-or-later)?|MPL-2\.0|ISC|Unlicense|CC0-1\.0)$/;
+    const bad = ((w.CONFIG.OPENREPO || {}).REPOS || []).filter(r =>
+      !r.nome || !r.assunto || !r.funcao || !/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(r.link || "") || !ok.test(r.licenca || ""));
+    if (bad.length) { console.log("BLOQUEADO: OpenRepo com repo incompleto ou sem licença aberta: " + bad.map(r => r.nome || r.link).join(", ")); process.exit(1); }
+  ' || fail=1
+fi
 [ $fail -eq 0 ] && echo "check.sh OK" || exit 1
