@@ -92,6 +92,8 @@ nav { display: flex; gap: 4px; }
   font-size: .9375rem; color: var(--text-2); text-decoration: none; border-radius: var(--r-sm);
 }
 .nav-link:hover { color: var(--red-strong); background: var(--red-soft); }
+/* No celular o Instagram sai do menu (continua no rodapé) pra caber Minicurso e OpenRepo. */
+@media (max-width: 479px) { .nav-insta { display: none; } }
 
 /* ---------- Hero ---------- */
 .hero { padding: 32px 0 64px; }
