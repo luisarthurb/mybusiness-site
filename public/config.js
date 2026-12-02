@@ -32,9 +32,10 @@ window.CONFIG = {
   // - nome, assunto, link (https://github.com/dono/repo), funcao e licenca preenchidos;
   // - licenca ABERTA (MIT, Apache-2.0, BSD, GPL, LGPL, AGPL, MPL-2.0, ISC, Unlicense, CC0).
   //   Repo público SEM licença não é grátis: todos os direitos são do autor. Não entra.
-  // - ativo (commit nos últimos 12 meses) e testado por nós. Atualize VERIFICADO_EM ao revisar.
+  // - ativo (commit nos últimos 12 meses). Atualize VERIFICADO_EM ao revisar.
+  // - usamos: true só pro que a gente usou de verdade; o resto aparece como "Curadoria".
   OPENREPO: {
-    VERIFICADO_EM: "28/11/2026",
+    VERIFICADO_EM: "02/12/2026",
     // Módulo pago do curso que ensina a instalar e usar esses repos.
     // Sem checkoutUrl + price -> "Me avise" (grava o interesse). Com os dois -> botão de compra.
     MODULO_PAGO: {
@@ -44,17 +45,79 @@ window.CONFIG = {
       checkoutUrl: "",
     },
     REPOS: [
-      { nome: "Motion", assunto: "Animação", link: "https://github.com/motiondivision/motion", licenca: "MIT",
+      // usamos: true = usado neste site (selo "Usamos"). Sem ele = curadoria: licença e atividade
+      // conferidas no GitHub, mas ainda não testado por nós (selo "Curadoria").
+
+      // IA no computador
+      { nome: "Ollama", assunto: "IA no computador", link: "https://github.com/ollama/ollama", licenca: "MIT",
+        funcao: "Roda modelos de IA abertos (Llama, Gemma, Qwen, DeepSeek e outros) no seu computador, sem mandar seus dados pra fora." },
+      { nome: "llama.cpp", assunto: "IA no computador", link: "https://github.com/ggml-org/llama.cpp", licenca: "MIT",
+        funcao: "O motor que faz modelos de linguagem rodarem rápido até em notebook comum. Vários apps de IA local usam ele por baixo." },
+      { nome: "LocalAI", assunto: "IA no computador", link: "https://github.com/mudler/LocalAI", licenca: "MIT",
+        funcao: "Roda modelos de texto, imagem e voz no seu próprio computador ou servidor, imitando a API da OpenAI. Não exige placa de vídeo." },
+
+      // Imagem
+      { nome: "ComfyUI", assunto: "Imagem", link: "https://github.com/Comfy-Org/ComfyUI", licenca: "GPL-3.0",
+        funcao: "Gera imagens e vídeos com IA montando o passo a passo em blocos ligados por fios. É o mais usado pra geração no próprio computador." },
+      { nome: "InvokeAI", assunto: "Imagem", link: "https://github.com/invoke-ai/InvokeAI", licenca: "Apache-2.0",
+        funcao: "Estúdio de criação de imagens com IA, com tela de edição pensada pra quem cria: gerar, ajustar e refazer partes da imagem." },
+      { nome: "Upscayl", assunto: "Imagem", link: "https://github.com/upscayl/upscayl", licenca: "AGPL-3.0",
+        funcao: "App de computador que aumenta a resolução de fotos com IA. Bom pra salvar foto de produto pequena ou meio borrada." },
+      { nome: "rembg", assunto: "Imagem", link: "https://github.com/danielgatis/rembg", licenca: "MIT",
+        funcao: "Tira o fundo de fotos automaticamente. Útil pra deixar foto de produto em fundo branco ou transparente." },
+
+      // Vídeo
+      { nome: "MoneyPrinterTurbo", assunto: "Vídeo", link: "https://github.com/harry0703/MoneyPrinterTurbo", licenca: "MIT",
+        funcao: "Gera vídeo curto a partir de um tema: escreve o roteiro, junta imagens de banco, narra e legenda, tudo automático." },
+      { nome: "pyvideotrans", assunto: "Vídeo", link: "https://github.com/jianchang512/pyvideotrans", licenca: "GPL-3.0",
+        funcao: "Traduz vídeos de um idioma pra outro, com legenda e dublagem. Serve pra levar um conteúdo pra outro público." },
+      { nome: "Open-Sora", assunto: "Vídeo", link: "https://github.com/hpcaitech/Open-Sora", licenca: "Apache-2.0",
+        funcao: "Modelo aberto que gera vídeo a partir de texto ou imagem. Pede computador com placa de vídeo forte." },
+
+      // Voz e áudio
+      { nome: "Whisper", assunto: "Voz e áudio", link: "https://github.com/openai/whisper", licenca: "MIT",
+        funcao: "Transcreve áudio e vídeo em texto, em dezenas de idiomas, português incluso. Base de muita ferramenta de legenda." },
+      { nome: "whisper.cpp", assunto: "Voz e áudio", link: "https://github.com/ggml-org/whisper.cpp", licenca: "MIT",
+        funcao: "Versão leve do Whisper: transcreve rápido até sem placa de vídeo, inclusive em Mac." },
+
+      // Documentos
+      { nome: "AnythingLLM", assunto: "Documentos", link: "https://github.com/Mintplex-Labs/anything-llm", licenca: "MIT",
+        funcao: "App de computador pra conversar com seus documentos (PDF, planilha, site) usando IA no seu computador ou na nuvem." },
+      { nome: "MarkItDown", assunto: "Documentos", link: "https://github.com/microsoft/markitdown", licenca: "MIT",
+        funcao: "Converte PDF, Word, Excel, PowerPoint e outros em texto limpo, pronto pra mandar pra IA ler." },
+      { nome: "Docling", assunto: "Documentos", link: "https://github.com/docling-project/docling", licenca: "MIT",
+        funcao: "Lê documentos difíceis (PDF com tabela, colunas e imagem) e transforma em texto organizado pra IA." },
+      { nome: "RAGFlow", assunto: "Documentos", link: "https://github.com/infiniflow/ragflow", licenca: "Apache-2.0",
+        funcao: "Faz a IA responder com base nos documentos da sua empresa e mostrar de onde tirou cada resposta." },
+
+      // Web e agentes
+      { nome: "Firecrawl", assunto: "Web e agentes", link: "https://github.com/firecrawl/firecrawl", licenca: "AGPL-3.0",
+        funcao: "Transforma páginas de sites em texto limpo pra IA ler e pesquisar. Respeite os termos de uso de cada site." },
+      { nome: "Browser Use", assunto: "Web e agentes", link: "https://github.com/browser-use/browser-use", licenca: "MIT",
+        funcao: "Deixa uma IA usar o navegador: clicar, pesquisar, preencher formulário. Confira antes de deixar ela comprar ou enviar algo." },
+      { nome: "CrewAI", assunto: "Web e agentes", link: "https://github.com/crewAIInc/crewAI", licenca: "MIT",
+        funcao: "Monta um time de agentes de IA, cada um com um papel (pesquisador, redator, revisor), trabalhando juntos numa tarefa." },
+
+      // Pra programar
+      { nome: "LangChain", assunto: "Pra programar", link: "https://github.com/langchain-ai/langchain", licenca: "MIT",
+        funcao: "Kit pra programador construir apps e agentes de IA ligando modelos, ferramentas e dados da empresa." },
+      { nome: "Transformers", assunto: "Pra programar", link: "https://github.com/huggingface/transformers", licenca: "Apache-2.0",
+        funcao: "A biblioteca que carrega milhares de modelos de IA abertos (texto, imagem, áudio) com poucas linhas de código." },
+      { nome: "Claude Cookbooks", assunto: "Pra programar", link: "https://github.com/anthropics/claude-cookbooks", licenca: "MIT",
+        funcao: "Receitas oficiais da Anthropic com exemplos prontos de uso do Claude: ferramentas, documentos, agentes." },
+
+      // Site (usados neste site)
+      { nome: "Motion", assunto: "Site", link: "https://github.com/motiondivision/motion", licenca: "MIT", usamos: true,
         funcao: "Anima elementos de páginas web: entradas, transições, sequências. É o que move as cenas do nosso minicurso." },
-      { nome: "Playwright", assunto: "Testes", link: "https://github.com/microsoft/playwright", licenca: "Apache-2.0",
+      { nome: "Playwright", assunto: "Site", link: "https://github.com/microsoft/playwright", licenca: "Apache-2.0", usamos: true,
         funcao: "Abre o seu site num navegador de verdade e testa sozinho: cliques, formulários, celular e computador, com print da tela." },
-      { nome: "Lighthouse", assunto: "Velocidade", link: "https://github.com/GoogleChrome/lighthouse", licenca: "Apache-2.0",
+      { nome: "Lighthouse", assunto: "Site", link: "https://github.com/GoogleChrome/lighthouse", licenca: "Apache-2.0", usamos: true,
         funcao: "Dá nota de velocidade, acessibilidade e boas práticas pra qualquer página, com a lista do que corrigir." },
-      { nome: "Fontsource", assunto: "Fontes", link: "https://github.com/fontsource/fontsource", licenca: "MIT",
+      { nome: "Fontsource", assunto: "Site", link: "https://github.com/fontsource/fontsource", licenca: "MIT", usamos: true,
         funcao: "Fontes do Google prontas pra hospedar no seu próprio site, sem mandar o IP do visitante pro Google. As fontes em si são OFL." },
-      { nome: "esbuild", assunto: "Código", link: "https://github.com/evanw/esbuild", licenca: "MIT",
+      { nome: "esbuild", assunto: "Site", link: "https://github.com/evanw/esbuild", licenca: "MIT", usamos: true,
         funcao: "Junta e compacta arquivos JavaScript em segundos. Usamos pra deixar a biblioteca de animação com 28 KB." },
-      { nome: "Supabase", assunto: "Banco e login", link: "https://github.com/supabase/supabase", licenca: "Apache-2.0",
+      { nome: "Supabase", assunto: "Site", link: "https://github.com/supabase/supabase", licenca: "Apache-2.0", usamos: true,
         funcao: "Banco de dados com login por email e API pronta. Dá pra usar na nuvem deles ou instalar no seu servidor." },
     ],
   },
