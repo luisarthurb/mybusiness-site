@@ -22,9 +22,9 @@
   $("year").textContent = new Date().getFullYear();
 
   // ---------- Filtro por assunto ----------
+  // Assuntos na ordem em que aparecem no config.js (o Luis decide a ordem).
   var assuntos = ["Todos"].concat(repos.map(function (r) { return r.assunto; })
-    .filter(function (a, i, arr) { return arr.indexOf(a) === i; })
-    .sort(function (a, b) { return a.localeCompare(b, "pt"); }));
+    .filter(function (a, i, arr) { return arr.indexOf(a) === i; }));
   function renderChips() {
     var w = $("or-chips");
     w.textContent = "";
@@ -46,7 +46,7 @@
     var list = repos.filter(function (r) {
       if (state.assunto !== "Todos" && r.assunto !== state.assunto) return false;
       if (!q) return true;
-      return norm(r.nome + " " + r.assunto + " " + r.funcao + " " + repoPath(r.link)).indexOf(q) >= 0;
+      return norm(r.nome + " " + r.assunto + " " + r.funcao + " " + repoPath(r.link) + (r.usamos ? " usamos" : " curadoria")).indexOf(q) >= 0;
     });
     var body = $("or-body");
     body.textContent = "";
@@ -54,7 +54,9 @@
       var tr = el("tr");
       var tdN = cell("Nome", "or-name");
       var nm = el("div");
-      nm.append(el("strong", null, r.nome), el("span", "or-path", repoPath(r.link)));
+      var seal = el("span", "or-seal" + (r.usamos ? " is-used" : ""), r.usamos ? "Usamos" : "Curadoria");
+      seal.title = r.usamos ? "Usado neste site" : "Licença e atividade conferidas; ainda não testado por nós";
+      nm.append(el("strong", null, r.nome), el("span", "or-path", repoPath(r.link)), seal);
       tdN.append(nm);
       var tdA = cell("Assunto");
       tdA.append(el("span", "pill", r.assunto));
@@ -63,9 +65,11 @@
       var tdL = cell("Licença");
       tdL.append(el("code", "or-lic", r.licenca));
       var tdK = cell("Link", "or-link");
-      var a = el("a", null, "Abrir no GitHub ↗");
+      // O nome acessível começa com o texto visível (comando de voz "clicar em Abrir no GitHub" funciona).
+      var a = el("a", null, "Abrir no GitHub");
+      var arrow = el("span", null, " ↗"); arrow.setAttribute("aria-hidden", "true"); a.append(arrow);
       a.href = r.link; a.target = "_blank"; a.rel = "noopener noreferrer";
-      a.setAttribute("aria-label", "Abrir " + r.nome + " no GitHub (abre em nova aba)");
+      a.setAttribute("aria-label", "Abrir no GitHub: " + r.nome + " (abre em nova aba)");
       tdK.append(a);
       tr.append(tdN, tdA, tdF, tdL, tdK);
       body.append(tr);
