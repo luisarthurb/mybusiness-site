@@ -35,7 +35,7 @@ window.CONFIG = {
   // - ativo (commit nos últimos 12 meses). Atualize VERIFICADO_EM ao revisar.
   // - usamos: true só pro que a gente usou de verdade; o resto aparece como "Curadoria".
   OPENREPO: {
-    VERIFICADO_EM: "02/12/2026",
+    VERIFICADO_EM: "03/12/2026",
     // Módulo pago do curso que ensina a instalar e usar esses repos.
     // Sem checkoutUrl + price -> "Me avise" (grava o interesse). Com os dois -> botão de compra.
     MODULO_PAGO: {
@@ -92,7 +92,7 @@ window.CONFIG = {
 
       // Web e agentes
       { nome: "Firecrawl", assunto: "Web e agentes", link: "https://github.com/firecrawl/firecrawl", licenca: "AGPL-3.0",
-        funcao: "Transforma páginas de sites em texto limpo pra IA ler e pesquisar. Respeite os termos de uso de cada site." },
+        funcao: "Transforma sites inteiros em texto limpo pra IA ler e pesquisar. É de código aberto: dá pra rodar de graça no seu computador, sem pagar o serviço deles. Respeite os termos de uso de cada site." },
       { nome: "Browser Use", assunto: "Web e agentes", link: "https://github.com/browser-use/browser-use", licenca: "MIT",
         funcao: "Deixa uma IA usar o navegador: clicar, pesquisar, preencher formulário. Confira antes de deixar ela comprar ou enviar algo." },
       { nome: "CrewAI", assunto: "Web e agentes", link: "https://github.com/crewAIInc/crewAI", licenca: "MIT",
