@@ -94,6 +94,12 @@ nav { display: flex; gap: 4px; }
 .nav-link:hover { color: var(--red-strong); background: var(--red-soft); }
 /* No celular o Instagram sai do menu (continua no rodapé) pra caber Minicurso e OpenRepo. */
 @media (max-width: 479px) { .nav-insta { display: none; } }
+@media (max-width: 600px) {
+  .com-noticias .nav-insta { display: none; }
+  .com-noticias .nav-link { padding: 0 5px; font-size: .875rem; }
+  .header-inner:has(.com-noticias) { flex-wrap: wrap; }
+  .com-noticias { flex-wrap: wrap; gap: 0; }
+}
 
 /* ---------- Hero ---------- */
 .hero { padding: 32px 0 64px; }
@@ -304,3 +310,26 @@ a.lesson-inner:hover { border-color: var(--red-strong); transform: translateY(-2
 .skill-dl { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: var(--r-sm); background: var(--red); color: var(--white); font-weight: 700; font-size: 1.1875rem; text-decoration: none; }
 .skill-dl:hover { background: var(--red-strong); }
 .skill-go { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: .9375rem; color: var(--red-strong); }
+
+/* Convite para a newsletter */
+.nl-link, .nl-dismiss, .nl-close { cursor:pointer; color:var(--red-strong); font:600 1rem var(--font-body); border:0; background:none; min-height:44px; padding:0; text-decoration:underline; text-underline-offset:3px }
+.nl-link[hidden], .nl [hidden] { display:none }
+.nl { width:min(460px,calc(100% - 24px)); max-height:92dvh; overscroll-behavior:contain; padding:clamp(18px,5vw,32px); border:none; border-top:5px solid var(--red); border-radius:14px; color:var(--text); box-shadow:0 16px 72px #0003; font-size:1rem; line-height:1.42 }
+.nl::backdrop { background:#1414149c }
+html:has(.nl[open]) { overflow:hidden }
+.nl .nl-close { position:absolute; top:6px; right:5px; width:44px; font-size:1.7rem; text-decoration:none; color:var(--text) }
+.nl .eyebrow { font-size:.7rem; margin-right:27px }
+.nl h2 { margin:12px 0 8px; font-size:clamp(2rem,5vw,2.5rem); line-height:1.02; text-transform:none; text-wrap:balance }
+.nl #nl-description { color:var(--text-2); margin-bottom:14px }
+.nl form { display:grid; gap:6px }
+.nl label { font-size:.94rem; font-weight:600; margin-top:5px }
+.nl label span { font-weight:400;color:var(--text-2) }
+.nl input:not([type=checkbox]):not(.hp) { height:44px; padding:8px 12px; border:1px solid #817b78; border-radius:6px; width:100%; min-width:0; font:400 1rem var(--font-body) }
+.nl .nl-opt { display:flex; align-items:flex-start; gap:9px; font-size:.88rem; font-weight:400 }
+.nl input[type=checkbox] { accent-color:var(--red-strong); margin:2px 0 0; width:18px; height:18px; flex:none }
+.nl .consent { margin-top:6px }
+.nl .btn { padding:12px; line-height:1.25; font-size:1.04rem; background:var(--red-strong) }
+.nl .btn:hover { background:var(--red-ink) }
+.nl .nl-dismiss { font-size:.95rem; display:block; margin:6px auto -8px; color:var(--text-2) }
+.nl .nl-msg { font-size:.9rem; color:var(--err) }
+.nl .nl-ok { color:var(--ok); font-weight:600; padding:16px 0 }

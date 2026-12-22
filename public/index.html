@@ -6,6 +6,7 @@
   <title>mybusiness · Newsletter semanal de IA pro seu negócio</title>
   <meta name="description" content="Newsletter semanal com usos práticos de IA para o seu negócio, mais skills de IA e mini-cursos. Grátis.">
   <link rel="canonical" href="https://mybusiness.ia.br/">
+  <link rel="alternate" type="application/rss+xml" title="Notícias do My Business" href="/noticias.xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="mybusiness">
@@ -33,7 +34,8 @@
       <a class="brand" href="#topo" aria-label="mybusiness, início">
         <span class="wordmark">MYBUSINESS</span>
       </a>
-      <nav aria-label="Principal">
+      <nav aria-label="Principal" class="com-noticias">
+        <a class="nav-link" href="/noticias">Notícias</a>
         <a class="nav-link" href="#vitrine" data-needs-showcase>Vitrine</a>
         <a class="nav-link" href="/cursos/skills">Minicurso</a>
         <a class="nav-link" href="/openrepo">OpenRepo</a>
@@ -51,6 +53,7 @@
         <h1>IA que trabalha pro seu negócio. <span class="accent">Pronta pra usar.</span></h1>
         <p class="lede">Toda semana, um email curto: um jeito prático de usar IA no seu negócio e um pedido pronto pra copiar. Grátis.</p>
         <div class="hero-form" id="hero-form"></div>
+        <button type="button" class="nl-link" data-newsletter hidden>Assinar com nome e celular</button>
         <div class="hero-status" role="note">
           <span class="pulse" aria-hidden="true"></span>
           <span><strong>Minicurso grátis no ar: Skills de IA.</strong> Aulas curtas e animadas, de 3 a 4 minutos. <a href="/cursos/skills">Assistir agora</a></span>
@@ -134,6 +137,7 @@
 
   <script src="config.js"></script>
   <script src="shared.js"></script>
+  <script src="/newsletter.js"></script>
   <script src="app.js"></script>
   <script src="/cursos/aulas.js"></script>
   <script src="home-curso.js"></script>

@@ -1,0 +1,7 @@
+# Arquivos derivados que o build cria na Vercel
+/public/noticias.html
+/public/noticias/
+/public/noticias.json
+/public/noticias.xml
+/public/llms.txt
+/supabase/.temp/

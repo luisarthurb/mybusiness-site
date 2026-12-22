@@ -2,6 +2,16 @@
 // ÚNICO ARQUIVO QUE VOCÊ EDITA. O resto (HTML/CSS/app.js) não precisa mexer.
 // ============================================================
 window.CONFIG = {
+  NOTICIAS: {
+    origem: "https://mybusiness.ia.br",
+    destinos: {
+      editorial: { nome: "Redação", texto: "Ver outras notícias", url: "https://mybusiness.ia.br/noticias" },
+      mypan: { nome: "MyPan", texto: "Pedir acesso antecipado ao MyPan", url: "https://www.mypan.com.br/acesso-antecipado" },
+      clube: { nome: "MyPan Clube", texto: "Ver o cartão do MyPan Clube", url: "https://clube.mypan.com.br/#dia" },
+      curso: { nome: "My Business", texto: "Começar o minicurso grátis", url: "https://mybusiness.ia.br/cursos/skills" },
+      openrepo: { nome: "My Business", texto: "Explorar o OpenRepo", url: "https://mybusiness.ia.br/openrepo" }
+    }
+  },
   // Newsletter: grava no seu Supabase (projeto mypan2, tabela mypan.mybusiness_subscribers).
   // A chave abaixo é a PUBLICÁVEL (feita pra ficar no site). NUNCA coloque aqui
   // a chave secreta nem a de administrador do Supabase: o check.sh bloqueia.

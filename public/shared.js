@@ -119,7 +119,7 @@
 
   // Assina a newsletter (mypan2 › subscribe_mybusiness_newsletter). Devolve a Response do fetch.
   // payload: { email, consent: true, interest? }
-  function subscribe(payload) {
+  function subscribe(payload, signal) {
     return fetch(C.SUPABASE_URL + "/rest/v1/rpc/subscribe_mybusiness_newsletter", {
       method: "POST",
       headers: {
@@ -127,7 +127,11 @@
         "apikey": C.SUPABASE_PUBLISHABLE_KEY,
         "Content-Profile": "mypan"
       },
-      body: JSON.stringify({ p_response: payload })
+      signal: signal,
+      body: JSON.stringify({ p_response: Object.assign({}, payload, { version: "2026-12-22" }) })
+    }).then(function (response) {
+      if (response.ok) document.dispatchEvent(new Event("mb-subscribed"));
+      return response;
     });
   }
 

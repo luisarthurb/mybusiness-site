@@ -1,0 +1,106 @@
+{
+  "slug": "chatgpt-claude-sonnet-opus-gpt-astra",
+  "tipo": "Notícia",
+  "tema": "Inteligência artificial",
+  "produto": "curso",
+  "titulo": "Claude ganha Sonnet 5.6 grátis. Como ele se compara ao ChatGPT com GPT-6.3 Astra?",
+  "pergunta": "Qual IA vale a pena testar para criar um site ou conferir um relatório?",
+  "resumo": "A Anthropic colocou o Sonnet 5.6 no plano gratuito do Claude. No ChatGPT, a OpenAI está liberando o GPT-6.3 Astra por etapas nos planos pagos. Para decidir se a assinatura compensa, compare as duas ferramentas com uma tarefa do seu negócio.",
+  "secoes": [
+    {
+      "titulo": "O que mudou em dezembro",
+      "paragrafos": [
+        "A Anthropic anunciou em 21 de dezembro o Claude Sonnet 5.6 e o Opus 5.6. O Sonnet passou a ser o modelo padrão para quem usa a versão gratuita do Claude na web. A empresa destaca o trabalho do Opus na leitura de gráficos densos e na criação de interfaces.",
+        "Dez dias antes, em 11 de dezembro, a OpenAI registrou nas notas do ChatGPT a liberação gradual do GPT-6.3 Astra para contas elegíveis dos planos Plus, Pro, Business, Enterprise e Edu. Entre os exemplos apresentados estão comparar relatórios e transformar um esboço em um site que funcione no celular e no computador."
+      ]
+    },
+    {
+      "titulo": "Qual IA testar primeiro?",
+      "paragrafos": [
+        "Se você ainda não assina nenhum dos dois serviços, o Sonnet permite começar sem contratar um plano. Se a empresa já paga pelo ChatGPT, veja se o Astra aparece na sua conta e compare as respostas antes de contratar outra ferramenta."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Modelo",
+          "Acesso anunciado",
+          "Tarefa para experimentar"
+        ],
+        "linhas": [
+          [
+            "Claude Sonnet 5.6",
+            "Padrão no Claude gratuito na web.",
+            "Resumir pedidos e apontar números ausentes."
+          ],
+          [
+            "Claude Opus 5.6",
+            "Planos pagos do Claude.",
+            "Ler uma tabela em imagem e conferir as unidades."
+          ],
+          [
+            "GPT-6.3 Astra",
+            "Liberação gradual no ChatGPT pago.",
+            "Comparar dois relatórios e mostrar onde os totais divergem."
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "O teste dos 30 bolos",
+      "paragrafos": [
+        "Experimente este pedido com os mesmos dados fictícios em cada ferramenta. Você consegue conferir a resposta sem enviar uma planilha de clientes.",
+        "“Uma confeitaria recebeu 30 encomendas a R$ 80 cada. Houve dois cancelamentos com estorno integral. O caixa registrou R$ 2.320 líquidos após os estornos. Sem taxas ou descontos, qual deveria ser o total? Mostre a diferença e diga o que precisa ser conferido.”",
+        "A resposta esperada é R$ 2.240, referentes a 28 vendas. Há R$ 80 a mais no caixa. Uma boa resposta pede os comprovantes dos estornos antes de atribuir a diferença a um erro específico. O enunciado não permite concluir a causa."
+      ]
+    },
+    {
+      "titulo": "Como decidir se vale pagar",
+      "paragrafos": [
+        "Anote o tempo até chegar a uma resposta correta, quantas correções você precisou pedir e se conseguiu conferir a conta. Para uma tarefa recorrente, guarde as instruções e repita o teste com novos valores.",
+        "As funções e os planos descritos aqui vêm dos anúncios dos fabricantes. A redação preparou o exercício e calculou a resposta de referência. Ainda não medimos o desempenho dos três modelos nesse teste."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Anthropic · Anúncio do Sonnet 5.6 e do Opus 5.6, 21 de dezembro",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "nome": "Claude · Disponibilidade dos modelos nos planos",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "nome": "OpenAI · Notas do ChatGPT de 11 de dezembro",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "nome": "OpenAI · Apresentação do GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+  ],
+  "data": "2026-12-22",
+  "verificacao": {
+    "primaria": {
+      "verificado": true,
+      "justificativa": "Os dois fabricantes anunciaram os modelos em suas páginas oficiais."
+    },
+    "contexto": {
+      "verificado": true,
+      "justificativa": "Os registros de 11 e 21 de dezembro de 2026 identificam os planos e a liberação gradual."
+    },
+    "links": {
+      "verificado": true,
+      "justificativa": "Os 4 links de referência foram conferidos em 22 de dezembro de 2026."
+    },
+    "limites": {
+      "verificado": true,
+      "justificativa": "O exemplo usa dados fictícios e a redação não executou um teste comparativo dos modelos."
+    },
+    "independente": {
+      "verificado": false,
+      "justificativa": "Pendente de confirmação por fonte independente para o conjunto das alegações centrais."
+    }
+  },
+  "aprovado": true,
+  "publicadoEm": "2026-12-22T11:13:23-03:00"
+}
