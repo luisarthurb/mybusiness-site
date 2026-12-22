@@ -5,6 +5,11 @@ window.CONFIG = {
   NOTICIAS: {
     origem: "https://mybusiness.ia.br",
     destinos: {
+      integracaoSicredi: {
+        nome: "My Business",
+        texto: "Falar com a My Business no WhatsApp",
+        url: "https://wa.me/5582991797776?text=" + encodeURIComponent("Olá, My Business! Li o guia sobre a API do Sicredi e quero conversar sobre a integração com o sistema da minha empresa.")
+      },
       editorial: { nome: "Redação", texto: "Ver outras notícias", url: "https://mybusiness.ia.br/noticias" },
       mypan: { nome: "MyPan", texto: "Pedir acesso antecipado ao MyPan", url: "https://www.mypan.com.br/acesso-antecipado" },
       clube: { nome: "MyPan Clube", texto: "Ver o cartão do MyPan Clube", url: "https://clube.mypan.com.br/#dia" },

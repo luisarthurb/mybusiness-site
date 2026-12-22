@@ -1,0 +1,121 @@
+{
+  "slug": "api-sicredi-antecipacao-recebiveis-pf-pj",
+  "tipo": "Guia",
+  "tema": "Tecnologia bancária",
+  "produto": "integracaoSicredi",
+  "titulo": "Como consultar a antecipação de recebíveis na API do Sicredi para PF e PJ",
+  "pergunta": "Qual rota do Sicredi usar para consultar antecipação de recebíveis de uma empresa?",
+  "resumo": "Para uma padaria com CNPJ, o ponto de partida é a rota business-invoice-financings. Ela consulta os produtos do Sicredi. O valor disponível para a empresa depende de uma avaliação individual.",
+  "data": "2026-12-22",
+  "secoes": [
+    {
+      "titulo": "A dúvida do caixa e a pergunta que a API responde",
+      "paragrafos": [
+        "Uma padaria vendeu R$ 8 mil a prazo e precisa pagar o fornecedor de farinha na sexta-feira. O dono quer saber se existe um produto de antecipação e quanto entraria na conta hoje. A API de Produtos e Serviços do Sicredi ajuda a responder à primeira pergunta.",
+        "O catálogo público separa os produtos por tipo de cliente. A consulta para empresas não recebe o CNPJ da padaria. Ela também não devolve o saldo de vendas a receber daquele estabelecimento, uma proposta individual ou uma decisão de crédito. Os R$ 8 mil são um exemplo fictício."
+      ]
+    },
+    {
+      "titulo": "Como escolher a função certa",
+      "paragrafos": [
+        "Na referência do Sicredi, a palavra personal identifica produtos para pessoa física. Business identifica os de pessoa jurídica. O método GET serve para consultar os dados."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Quem consulta",
+          "Rota de antecipação",
+          "Exemplo de uso"
+        ],
+        "linhas": [
+          [
+            "Pessoa física",
+            "GET /personal-invoice-financings",
+            "Ver os produtos destinados a pessoas físicas."
+          ],
+          [
+            "Pessoa jurídica",
+            "GET /business-invoice-financings",
+            "Consultar o catálogo para uma padaria ou restaurante com CNPJ."
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Como testar a integração no Swagger",
+      "paragrafos": [
+        "1. Entre no Portal do Desenvolvedor do Sicredi e faça login para testar no ambiente de simulação, o sandbox. Em Open Data, abra Produtos e Serviços e selecione a operação GET para o público desejado.",
+        "2. Na consulta para empresas, escolha business-invoice-financings. Comece com page igual a 1 e page-size igual a 25. A especificação aceita de 1 a 1.000 registros por página.",
+        "3. Se usar o identificador do aplicativo criado no portal, envie-o no cabeçalho client_id. A especificação OpenAPI marca esse campo como opcional nas duas rotas. O identificador é do aplicativo. Não insira CPF, CNPJ nem senha de conta nesse campo.",
+        "4. Execute a consulta. Para reproduzi-la no seu sistema, faça uma requisição GET para o endereço de teste abaixo. A parte /sb/ identifica o sandbox indicado pelo Sicredi.",
+        "https://api.sicredi.com.br/sb/open-banking/products-services/v1/business-invoice-financings?page=1&page-size=25"
+      ]
+    },
+    {
+      "titulo": "O que mostrar quando a consulta voltar",
+      "paragrafos": [
+        "O código HTTP 200 indica que a consulta foi bem-sucedida. Antes de preencher a tela, confira o conteúdo recebido. A referência v1 consultada informa o status, mas não detalha os campos da resposta dessas duas operações.",
+        "Para o código 404, o Sicredi indica que nenhum produto foi encontrado. Mostre essa mensagem e confira a rota e a página consultadas. Dizer ao dono da padaria que o crédito foi negado seria uma conclusão sem base.",
+        "Uma boa tela separa a consulta ao catálogo da solicitação de uma proposta. Para conhecer o valor líquido e as condições da operação, o responsável pela empresa precisa consultar o Sicredi pelos canais apropriados. As rotas deste guia também não servem para dar baixa em vendas, conferir pagamentos ou contratar a antecipação."
+      ]
+    },
+    {
+      "titulo": "Outras consultas disponíveis",
+      "paragrafos": [
+        "O mesmo catálogo inclui contas, cartões de crédito, empréstimos, financiamentos e adiantamento a depositante. Cada grupo tem uma rota para pessoa física e outra para pessoa jurídica. A documentação do Sicredi diferencia essas informações públicas dos dados privados de clientes, que dependem de autorização do titular."
+      ]
+    },
+    {
+      "titulo": "Quer integrar a API do Sicredi ao seu sistema?",
+      "paragrafos": [
+        "A My Business faz a integração do seu sistema com a API de Produtos e Serviços do Sicredi. Conte pelo WhatsApp qual sistema sua empresa usa e quais informações do catálogo você quer consultar.",
+        "Para começar a conversa, basta descrever o que você precisa. Evite enviar senhas, chaves de acesso ou dados bancários."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Sicredi · Produtos e Serviços e operações disponíveis",
+      "url": "https://developer.sicredi.com.br/pt/products/open-finance/produtos-e-servicos"
+    },
+    {
+      "nome": "Sicredi · Swagger de antecipação para pessoa física",
+      "url": "https://developer.sicredi.com.br/pt/products/open-finance/produtos-e-servicos/swagger#get/personal-invoice-financings"
+    },
+    {
+      "nome": "Sicredi · Swagger de antecipação para empresas",
+      "url": "https://developer.sicredi.com.br/pt/products/open-finance/produtos-e-servicos/swagger#get/business-invoice-financings"
+    },
+    {
+      "nome": "Sicredi · Introdução, acesso ao sandbox e dados abertos",
+      "url": "https://developer.sicredi.com.br/pt/docs/general/introducao"
+    },
+    {
+      "nome": "Sicredi · Especificação OpenAPI de Produtos e Serviços",
+      "url": "https://developer.sicredi.com.br/api/products/open-finance/produtos-e-servicos/spec"
+    }
+  ],
+  "verificacao": {
+    "primaria": {
+      "verificado": true,
+      "justificativa": "O contrato OpenAPI do Sicredi identifica as rotas para PF e PJ, a paginação, o cabeçalho opcional e os códigos de resposta."
+    },
+    "contexto": {
+      "verificado": true,
+      "justificativa": "A consulta em 22/12/2026 usou a versão 1.0.0 de Produtos e Serviços, com o endereço de sandbox indicado pelo Sicredi."
+    },
+    "links": {
+      "verificado": true,
+      "justificativa": "Conferimos a referência, a especificação, o acesso ao Swagger e as instruções do portal do Sicredi."
+    },
+    "limites": {
+      "verificado": true,
+      "justificativa": "O cenário da padaria é ilustrativo. O exemplo foi testado com respostas simuladas, sem operação bancária ou validação do retorno real."
+    },
+    "independente": {
+      "verificado": false,
+      "justificativa": "O guia se baseia na documentação do Sicredi. O comportamento do serviço não foi confirmado de forma independente."
+    }
+  },
+  "aprovado": true,
+  "publicadoEm": "2026-12-22T13:53:00-03:00"
+}

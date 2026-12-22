@@ -45,8 +45,12 @@ const items = readdirSync(src).filter(f=>f.endsWith('.json')).map(file=>{
   assert(/^\d{4}-\d\d-\d\d$/.test(a.data) && new Date(a.data).toISOString().startsWith(a.data),'Data inválida')
   if(!preview) {
     const day=String(a.publicadoEm).slice(0,10)
-    assert(!editions.has(day),'Já existe uma edição publicada nesse dia de Maceió')
-    editions.add(day)
+    // Edição extra autorizada em 22/12. As demais continuam limitadas a uma por dia.
+    const extra = day==='2026-12-22' && a.slug==='api-sicredi-antecipacao-recebiveis-pf-pj'
+    if (!extra) {
+      assert(!editions.has(day),'Já existe uma edição publicada nesse dia de Maceió')
+      editions.add(day)
+    }
     assert(a.aprovado === true, 'Matéria sem aprovação: '+file)
     for (const t of [a.publicadoEm, a.atualizadoEm ?? a.publicadoEm]) {
       assert(/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d-03:00$/.test(t) && Date.parse(t)<=Date.now(), 'Confirme a data em Maceió')
@@ -86,7 +90,9 @@ const items = readdirSync(src).filter(f=>f.endsWith('.json')).map(file=>{
   const confianca={nota,pontos,pesos,criterios:Object.fromEntries(Object.entries(a.verificacao).map(([k,v])=>[k,v.justificativa]))}
   if(!preview) assert(nota>=80 && pontos.primaria && pontos.links && pontos.contexto && pontos.limites,'Verificação insuficiente')
   const target=destinos[a.produto]
-  const relacao = target.nome==='Redação' ? 'Conteúdo editorial do My Business.' : target.nome==='My Business' ? 'Este texto apresenta um recurso do próprio My Business.' : 'O '+target.nome+' é um produto da mesma equipe do My Business.'
+  const relacao = target===destinos.integracaoSicredi
+    ? 'A My Business oferece o serviço de integração descrito no fim deste guia.'
+    : target.nome==='Redação' ? 'Conteúdo editorial do My Business.' : target.nome==='My Business' ? 'Este texto apresenta um recurso do próprio My Business.' : 'O '+target.nome+' é um produto da mesma equipe do My Business.'
   const {slug,tipo,tema,titulo,pergunta,resumo,secoes,fontes}=a
   return {slug,tipo,tema,titulo,pergunta,resumo,secoes,fontes,autor:author,relacao,destino:target,confianca,
     ...(preview ? {status:'rascunho',data:a.data} : {url:url(a),publicadoEm:a.publicadoEm,atualizadoEm:a.atualizadoEm??a.publicadoEm})}
@@ -101,6 +107,19 @@ const graphic = a => {
   const id=a.slug
   // Desenhos editoriais para cada assunto, sem texto necessário para ler a matéria.
   const art={
+    integracaoSicredi: `<g transform="rotate(-7 155 136)">
+      <rect x="59" y="55" width="208" height="174" rx="16" fill="#191919"/>
+      <rect x="49" y="44" width="208" height="174" rx="16" fill="#fff2d9"/>
+      <path fill="#191919" d="M78 108v-9l75-36 75 36v9zM81 184h144v10H81zM89 168h128v8H89z"/>
+      <circle cx="153" cy="89" r="8" fill="#ff4138"/><path stroke="#191919" stroke-width="16" d="M105 116v45m32-45v45m32-45v45m32-45v45"/>
+    </g><g transform="rotate(8 310 172)">
+      <rect x="223" y="117" width="171" height="126" rx="15" fill="#ffb888"/>
+      <rect x="214" y="108" width="171" height="126" rx="15" fill="#171615"/>
+      <path stroke="#fff2d9" stroke-width="3" d="M214 137h171"/>
+      <circle cx="232" cy="123" r="4" fill="#ff4138"/><circle cx="245" cy="123" r="4" fill="#ffb888"/>
+      <path stroke="#fff2d9" fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" d="m265 164-22 21 22 20m69-41 22 21-22 20"/>
+      <path stroke="#ff5449" stroke-width="10" stroke-linecap="round" d="m311 156-23 58"/>
+    </g>`,
     MyPan: `<g transform="rotate(-9 220 142)"><path fill="#201d1c" d="M117 41h220v220l-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7z"/>
       <path fill="#fff9eb" d="M109 28h218v220l-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-9 7z"/>
       <path stroke="#25201c" stroke-width="6" d="M135 71h63m-63 19h92m-92 20h51m80-39h37m-33 19h33m-24 20h24"/>
@@ -113,7 +132,7 @@ const graphic = a => {
     curso: `<g transform="rotate(-6 220 140)"><rect x="73" y="54" width="310" height="196" rx="14" fill="#ffbd91"/><rect x="62" y="40" width="310" height="196" rx="14" fill="#191919"/><path stroke="#fff0d8" stroke-width="3" d="M62 84h310"/><path stroke="#ff4a43" stroke-width="12" stroke-dasharray="12 8" d="M84 63h53"/><path fill="none" stroke="#fff3df" stroke-width="13" d="M172 126l-42 34 42 31m89-65 42 34-42 31"/><path stroke="#ff433a" stroke-width="12" d="M230 111l-29 92"/></g>`,
     openrepo: `<g transform="rotate(-7 220 140)"><rect x="68" y="55" width="284" height="158" rx="16" fill="#161616"/><path fill="#fff5dc" d="M57 43h284v157H159l-55 38v-38H57z"/><path stroke="#222" stroke-width="10" d="M90 86h177M90 120h112M90 154h122"/><g fill="none" stroke="#181818" stroke-width="17"><path d="M308 172l60 71"/><circle cx="272" cy="135" r="62" fill="#ffbd91"/></g><path fill="#d61e21" d="M236 107h31v33l-19 24h-13l12-25h-11zm43 0h31v33l-19 24h-13l12-25h-11z"/></g>`
   }
-  return `<svg class="art" aria-hidden="true" viewBox="0 0 440 280" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="p-${id}" width="8" height="8" patternUnits="userSpaceOnUse"><circle fill="#8b120f" opacity=".34" cx="2" cy="2" r="1"/></pattern></defs><path fill="#ff4138" d="M0 0h440v280H0z"/><path fill="url(#p-${id})" d="M0 0h440v280H0z"/>${art[a.destino.nome]||art[a.destino.url.endsWith('openrepo')?'openrepo':'curso']}</svg>`
+  return `<svg class="art" aria-hidden="true" viewBox="0 0 440 280" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="p-${id}" width="8" height="8" patternUnits="userSpaceOnUse"><circle fill="#8b120f" opacity=".34" cx="2" cy="2" r="1"/></pattern></defs><path fill="#ff4138" d="M0 0h440v280H0z"/><path fill="url(#p-${id})" d="M0 0h440v280H0z"/>${(a.destino===destinos.integracaoSicredi ? art.integracaoSicredi : art[a.destino.nome]||art[a.destino.url.endsWith('openrepo')?'openrepo':'curso'])}</svg>`
 }
 
 const label = 'Notícias e guias'
