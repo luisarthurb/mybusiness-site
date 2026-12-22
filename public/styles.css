@@ -325,7 +325,7 @@ html:has(.nl[open]) { overflow:hidden }
 .nl label { font-size:.94rem; font-weight:600; margin-top:5px }
 .nl label span { font-weight:400;color:var(--text-2) }
 .nl input:not([type=checkbox]):not(.hp) { height:44px; padding:8px 12px; border:1px solid #817b78; border-radius:6px; width:100%; min-width:0; font:400 1rem var(--font-body) }
-.nl .nl-opt { display:flex; align-items:flex-start; gap:9px; font-size:.88rem; font-weight:400 }
+.nl .nl-opt:not([hidden]) { display:flex; align-items:flex-start; gap:9px; font-size:.88rem; font-weight:400 }
 .nl input[type=checkbox] { accent-color:var(--red-strong); margin:2px 0 0; width:18px; height:18px; flex:none }
 .nl .consent { margin-top:6px }
 .nl .btn { padding:12px; line-height:1.25; font-size:1.04rem; background:var(--red-strong) }
