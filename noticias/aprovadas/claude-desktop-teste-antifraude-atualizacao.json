@@ -1,0 +1,103 @@
+{
+  "slug": "claude-desktop-teste-antifraude-atualizacao",
+  "tipo": "Notícia",
+  "tema": "Privacidade e IA",
+  "produto": "editorial",
+  "titulo": "Anthropic encerra teste antifraude no Claude Desktop e orienta atualizar o aplicativo",
+  "pergunta": "Quem pode ter participado do teste antifraude do Claude Desktop e como remover o código?",
+  "resumo": "Entre 15 e 27 de dezembro, o teste atingiu menos de 10% das contas Free, Pro, Max e Ultra que usaram o Claude Desktop, segundo a Anthropic. A empresa já desligou a coleta. A atualização remove o código que ficou no computador.",
+  "data": "2026-12-29",
+  "secoes": [
+    {
+      "titulo": "O plano da conta faz diferença",
+      "paragrafos": [
+        "Dois funcionários de uma padaria usam o mesmo computador para preparar orçamentos. Um acessa o Claude Desktop pela conta Team da empresa. O outro entra com uma assinatura Pro pessoal. Segundo a Anthropic, só a segunda conta poderia ter participado do teste nesse exemplo.",
+        "A empresa informou que deixou de fora as contas Team e Enterprise, o acesso pela API e o Claude Code no terminal. Quem usou uma conta pessoal no computador do trabalho pode ter entrado na amostra. A Anthropic não informou quantas contas brasileiras participaram.",
+        "Há um detalhe importante para quem está conferindo as máquinas da equipe. A presença de um arquivo chamado Umber Finch, por si só, não comprova coleta. Segundo a empresa, o aplicativo podia criar o arquivo antes de receber autorização do servidor para executar a verificação."
+      ]
+    },
+    {
+      "titulo": "Quais dados entraram no teste",
+      "paragrafos": [
+        "A Anthropic diz que tentava identificar a criação de contas em massa para revenda. As informações coletadas variavam conforme o aparelho e podiam incluir identificadores do computador, características do hardware, uso de VPN e o estado do antivírus. A empresa afirma que o teste não leu conversas, documentos nem o conteúdo digitado.",
+        "A própria Anthropic reconheceu que o código permitia acessar mais dados do que o teste exigia. Em reportagem de 29 de dezembro, o Axios confirmou a retirada da ferramenta nas versões mais recentes para Mac e Windows. O veículo não conseguiu determinar quais computadores passaram pela verificação nem quanto do material foi retido.",
+        "A empresa afirma que está apagando os dados do teste, com exceções quando houver obrigação legal de conservá-los. Atualizar o aplicativo remove o código local. A exclusão dos dados já enviados fica a cargo da Anthropic."
+      ]
+    },
+    {
+      "titulo": "Como conferir a atualização no trabalho",
+      "paragrafos": [
+        "No Mac, abra o menu Claude. No Windows, abra Help (Ajuda). Selecione Check for Updates (Buscar atualizações). Quando a empresa controla as instalações, peça à equipe de TI que confirme a versão em cada computador.",
+        "A Anthropic publicou referências diferentes para cada canal de distribuição. Compare a versão instalada com a linha do canal usado pela sua equipe."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Canal",
+          "Versão com a remoção",
+          "O que conferir"
+        ],
+        "linhas": [
+          [
+            "Stable",
+            "20.3155.2",
+            "É o canal padrão. Veja se há atualização disponível."
+          ],
+          [
+            "Latest",
+            "20.9373.0 ou posterior",
+            "A indicação “latest” aparece junto à versão em About Claude."
+          ],
+          [
+            "Staggered",
+            "19.39161.8 ou posterior",
+            "Confirme com a TI se a empresa usa esse canal."
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "O que vale registrar",
+      "paragrafos": [
+        "Para a padaria do exemplo, a conferência pode caber em uma linha por computador. Anote os planos usados entre 15 e 27 de dezembro de 2026, o canal, a versão instalada e a data da atualização. Assim, a equipe consegue identificar as máquinas que ainda precisam de atenção sem recolher conversas ou orçamentos de clientes."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Anthropic · Alcance do teste, dados coletados e versões corrigidas",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "nome": "Anthropic · Como conferir atualizações e canais do Claude Desktop",
+      "url": "https://support.claude.com/en/articles/10065433-install-claude-desktop"
+    },
+    {
+      "nome": "Axios · Verificação da retirada do código no Mac e no Windows, 29 de dezembro de 2026",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+    }
+  ],
+  "verificacao": {
+    "primaria": {
+      "verificado": true,
+      "justificativa": "A Anthropic identifica o período do teste, os planos, as categorias de dados e as versões com a remoção."
+    },
+    "contexto": {
+      "verificado": true,
+      "justificativa": "O percentual considera o conjunto dos planos pessoais que usaram o aplicativo de computador no período. Não há recorte brasileiro no comunicado."
+    },
+    "links": {
+      "verificado": true,
+      "justificativa": "A redação consultou os dois documentos de suporte da Anthropic e a reportagem do Axios em 29 de dezembro de 2026."
+    },
+    "limites": {
+      "verificado": true,
+      "justificativa": "O caso da padaria é hipotético. As informações sobre coleta e exclusão são declarações da Anthropic. Não identificamos as contas incluídas."
+    },
+    "independente": {
+      "verificado": true,
+      "justificativa": "O Axios verificou a retirada do código nas versões recentes para Mac e Windows. Essa verificação não comprova a exclusão dos dados dos servidores."
+    }
+  },
+  "aprovado": true,
+  "publicadoEm": "2026-12-29T08:02:04-03:00"
+}
