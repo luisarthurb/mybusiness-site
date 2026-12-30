@@ -1,0 +1,105 @@
+{
+  "slug": "cartao-fidelidade-digital-para-cafeterias",
+  "tipo": "Análise",
+  "tema": "Fidelização",
+  "produto": "clube",
+  "titulo": "Quantas vendas extras pagam o cartão fidelidade digital de uma cafeteria?",
+  "pergunta": "Como calcular se um programa de fidelidade com selos se paga e medir a volta dos clientes em 30 dias?",
+  "resumo": "Numa cafeteria que gasta R$ 74,90 por mês com o programa e ganha R$ 5 de margem por pedido, são necessárias 15 vendas extras para cobrir o custo. A parte difícil é descobrir quantos clientes voltariam de qualquer jeito.",
+  "data": "2026-12-30",
+  "secoes": [
+    {
+      "titulo": "A segunda compra de janeiro",
+      "paragrafos": [
+        "Quem pede um café toda manhã pode completar um cartão de selos sem mudar a rotina. Já a pessoa que passou uma vez nas férias e resolveu voltar por causa do prêmio trouxe uma venda extra. No caixa, os dois pedidos parecem iguais.",
+        "A diferença importa na virada do ano. Na sondagem divulgada em 29 de dezembro de 2026, o FGV IBRE registrou alta de 6,2 pontos no indicador de demanda prevista para os três meses seguintes. O indicador de demanda atual avançou só 0,3 ponto. A pesquisa mede a percepção de empresas de serviços no Brasil. O movimento de cada cafeteria precisa ser medido no balcão."
+      ]
+    },
+    {
+      "titulo": "Quanto custa dar um café de prêmio?",
+      "paragrafos": [
+        "O Sebrae RN recomenda comparar o custo da recompensa com a margem do produto e acompanhar a frequência de retorno. Para fazer essa conta, usamos a mensalidade de R$ 44,90 que constava na página do MyPan Clube em 30 de dezembro de 2026. Os demais valores são fictícios.",
+        "Imagine que a loja entregue dez cafés de prêmio no mês e gaste R$ 3 para preparar cada um. Somando os R$ 30 em brindes à mensalidade, o programa custa R$ 74,90. Se cada venda extra deixa R$ 5 depois de descontados os custos variáveis, divida R$ 74,90 por R$ 5 e arredonde para cima.",
+        "Com 15 vendas, sobram só dez centavos. Se a operação exigir horas extras ou se um brinde substituir uma compra que o cliente faria, inclua esse custo antes de decidir."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Vendas extras no mês",
+          "Margem das vendas extras",
+          "Saldo após o custo do programa"
+        ],
+        "linhas": [
+          [
+            "10",
+            "R$ 50,00",
+            "−R$ 24,90"
+          ],
+          [
+            "15",
+            "R$ 75,00",
+            "R$ 0,10"
+          ],
+          [
+            "20",
+            "R$ 100,00",
+            "R$ 25,10"
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Quem voltou em 30 dias?",
+      "paragrafos": [
+        "Separe os clientes que ganharam o primeiro selo por uma compra na mesma semana. Deixe de fora os selos de boas-vindas. Conte cada pessoa uma vez se ela fez outra compra em um dia diferente, até 30 dias depois da primeira. Espere que todos completem esse prazo.",
+        "Se 18 dos 60 clientes voltaram, a taxa de retorno foi de 30%. Agora imagine que, antes do cartão, 15 de 60 clientes de uma semana comparável já voltavam. A diferença é de três pessoas, ou cinco pontos percentuais.",
+        "Se, no mês inteiro, o cartão tiver gerado só três pedidos extras, a margem adicional será de R$ 15. Faltarão R$ 59,90 para cobrir o custo do programa. Compare várias semanas e anote feriados, férias e promoções antes de atribuir a mudança ao cartão."
+      ]
+    },
+    {
+      "titulo": "Do carimbo ao QR Code no balcão",
+      "paragrafos": [
+        "O papel pode funcionar bem quando o público prefere evitar cadastros. Para medir a segunda compra, porém, quem usa papel precisa registrar a data do primeiro carimbo e da visita seguinte. Só contar os cartões completos deixa de fora quem parou no caminho.",
+        "No MyPan Clube, produto da equipe do My Business, o cliente abre o cartão pelo navegador do celular, sem instalar aplicativo. O QR Code de entrada serve para o cadastro. A cada compra, o atendente libera outro código, válido por 60 segundos e de uso único. No resgate, o cliente mostra seu QR e a equipe confirma a entrega do prêmio.",
+        "A página do produto permite acompanhar o exemplo do Café Aurora. A cafeteria é fictícia, mas preencher o formulário cria um cadastro real. O cartão no navegador já está disponível. O MyPan Clube ainda não oferece a opção de salvar o cartão nas carteiras da Apple e do Google."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "FGV IBRE · Sondagem de Serviços de dezembro, divulgada em 29 de dezembro de 2026",
+      "url": "https://portalibre.fgv.br/noticias/confianca-de-servicos-subiu-em-dezembro"
+    },
+    {
+      "nome": "Sebrae RN · Como calcular o custo e acompanhar um programa de fidelidade",
+      "url": "https://blog.rn.sebrae.com.br/programa-de-fidelidade/"
+    },
+    {
+      "nome": "MyPan Clube · Preço, cartão no navegador e demonstração do Café Aurora",
+      "url": "https://clube.mypan.com.br/"
+    }
+  ],
+  "verificacao": {
+    "primaria": {
+      "verificado": true,
+      "justificativa": "O FGV IBRE publicou os indicadores de demanda. A página oficial do MyPan Clube descreve o plano, os selos e o resgate."
+    },
+    "contexto": {
+      "verificado": true,
+      "justificativa": "A sondagem brasileira de dezembro de 2026 trata do setor de serviços em geral. A mensalidade foi consultada em 30 de dezembro."
+    },
+    "links": {
+      "verificado": true,
+      "justificativa": "A redação conferiu as páginas do FGV IBRE, do Sebrae RN e do MyPan Clube em 30 de dezembro de 2026."
+    },
+    "limites": {
+      "verificado": true,
+      "justificativa": "O MyPan Clube pertence à nossa equipe. Margens, custos dos cafés e visitas são exemplos. Uma comparação entre semanas não prova o efeito do cartão."
+    },
+    "independente": {
+      "verificado": false,
+      "justificativa": "O Sebrae RN fundamenta o método de avaliação. Falta uma verificação independente dos resultados do MyPan Clube em cafeterias."
+    }
+  },
+  "aprovado": true,
+  "publicadoEm": "2026-12-30T08:11:47-03:00"
+}
