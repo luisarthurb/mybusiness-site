@@ -1,0 +1,102 @@
+{
+  "slug": "simples-nacional-fim-regime-caixa-vendas-a-prazo",
+  "tipo": "Notícia",
+  "tema": "Gestão e tecnologia",
+  "produto": "editorial",
+  "data": "2026-12-31",
+  "titulo": "Simples Nacional encerra regime de caixa em janeiro. Como ficam as vendas a prazo?",
+  "pergunta": "Uma empresa do Simples que usou o regime de caixa em 2026 deve incluir em dezembro as parcelas que só vai receber em 2027?",
+  "resumo": "Para micro e pequenas empresas do Simples que usaram o regime de caixa em 2026, o saldo a receber das operações feitas até 31 de dezembro entra na apuração de dezembro, mesmo que o cliente só pague em 2027.",
+  "secoes": [
+    {
+      "titulo": "O que ficou para março",
+      "paragrafos": [
+        "Em comunicado de 30 de dezembro, a Receita Federal esclareceu que o Simples Nacional vai manter as tabelas de 2026 durante janeiro e fevereiro de 2027. A cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) prevista na transição ficou para 1º de março.",
+        "O fim do regime de caixa segue marcado para 1º de janeiro. A Resolução nº 200 do Comitê Gestor do Simples Nacional, publicada em 29 de dezembro, excluiu essa mudança do adiamento. Para as empresas brasileiras que apuravam pelo valor recebido, passa a valer o regime de competência. A receita entra na apuração do período em que a empresa a gera, mesmo que o cliente pague depois."
+      ]
+    },
+    {
+      "titulo": "Uma encomenda de R$ 3 mil com pagamento em duas etapas",
+      "paragrafos": [
+        "Imagine uma padaria do Simples que adotou o regime de caixa em 2026. Em dezembro, ela faturou e entregou uma encomenda de R$ 3 mil. O cliente pagou R$ 1.200 no ato e combinou quitar os R$ 1.800 restantes em janeiro.",
+        "A regra de transição está no artigo 144-C da Resolução CGSN nº 140, incluído pela Resolução nº 196. A padaria precisa somar o saldo em aberto à parte que já recebeu em dezembro. Quando o cliente quitar a dívida, o pagamento entra no caixa sem gerar uma segunda inclusão na receita tributável.",
+        "Neste exemplo fictício, os R$ 3 mil representam a receita da venda que entra na base de cálculo de dezembro. O imposto a pagar depende da apuração da empresa."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Período",
+          "Dinheiro recebido",
+          "Receita dessa venda na apuração"
+        ],
+        "linhas": [
+          [
+            "Dezembro de 2026",
+            "R$ 1.200",
+            "R$ 3.000"
+          ],
+          [
+            "Janeiro de 2027",
+            "R$ 1.800",
+            "R$ 0"
+          ],
+          [
+            "Total",
+            "R$ 3.000",
+            "R$ 3.000"
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "O que conferir no sistema de vendas",
+      "paragrafos": [
+        "Primeiro, confirme com a contabilidade qual regime a empresa usou em 2026. Se já apurava por competência, somar novamente as parcelas de vendas já reconhecidas pode duplicar a receita.",
+        "Se usava o regime de caixa, gere a posição de contas a receber em 31 de dezembro. Inclua no relatório as parcelas a vencer e as vencidas. Uma busca limitada aos atrasos deixaria de fora os R$ 1.800 da padaria.",
+        "Cruze o relatório com as vendas de mercadorias e os serviços já realizados, inclusive nos meses anteriores. Para cada documento fiscal, compare o valor total com a soma do que já entrou e do que falta receber. Na padaria do exemplo, os R$ 1.200 pagos e os R$ 1.800 em aberto devem somar os R$ 3 mil da encomenda.",
+        "Por fim, confira com a contabilidade como identificar no sistema as parcelas incluídas no fechamento. Mantenha o saldo a receber até o pagamento. Se houver cancelamento ou devolução depois da virada, separe o documento original para a contabilidade avaliar o ajuste no período correto."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Receita Federal · Calendário do Simples Nacional, atualizado em 30 de dezembro de 2026",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027"
+    },
+    {
+      "nome": "Diário Oficial da União · Resolução CGSN nº 200, artigo 1º, parágrafos 1º e 2º",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811"
+    },
+    {
+      "nome": "Diário Oficial da União · Resolução CGSN nº 196 e regra de transição do artigo 144-C",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719"
+    },
+    {
+      "nome": "Fecomércio MG · Análise da transição e dos recebimentos pendentes",
+      "url": "https://fecomerciomg.org.br/noticias/juridico-informa-simples-nacional-novas-regras-de-tributacao-sao-parcialmente-suspensas-ate-marco-de-2027/"
+    }
+  ],
+  "verificacao": {
+    "primaria": {
+      "verificado": true,
+      "justificativa": "A redação conferiu as Resoluções CGSN nº 196 e nº 200 no Diário Oficial da União e o comunicado da Receita Federal."
+    },
+    "contexto": {
+      "verificado": true,
+      "justificativa": "A regra de transição descrita vale para microempresas e empresas de pequeno porte do Simples Nacional no Brasil que adotaram o regime de caixa em 2026."
+    },
+    "links": {
+      "verificado": true,
+      "justificativa": "Em 31 de dezembro de 2026, a redação abriu os quatro documentos e conferiu as datas, os dispositivos e a interpretação da transição."
+    },
+    "limites": {
+      "verificado": true,
+      "justificativa": "A venda da padaria é hipotética e ilustra o reconhecimento da receita. A matéria não calcula o imposto de uma empresa específica."
+    },
+    "independente": {
+      "verificado": true,
+      "justificativa": "A análise da Fecomércio MG confirma o fim do regime de caixa em janeiro e a inclusão do saldo em dezembro sem repetir a tributação no recebimento."
+    }
+  },
+  "aprovado": true,
+  "publicadoEm": "2026-12-31T08:11:56-03:00"
+}
