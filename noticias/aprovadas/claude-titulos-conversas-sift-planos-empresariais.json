@@ -1,0 +1,97 @@
+{
+  "slug": "claude-titulos-conversas-sift-planos-empresariais",
+  "tipo": "Notícia",
+  "tema": "Privacidade e IA",
+  "produto": "editorial",
+  "titulo": "Anthropic enviou por engano títulos de conversas do Claude à Sift",
+  "pergunta": "Quem usa o Claude no plano Team ou Enterprise também precisa tomar alguma providência?",
+  "resumo": "O aviso abrange todos os planos do Claude na web e no computador, inclusive Team e Enterprise, de junho de 2024 a dezembro de 2026. A Anthropic diz que enviou títulos à empresa de prevenção a fraudes, sem as conversas completas, e orienta recarregar as abas abertas e reiniciar o Claude Desktop.",
+  "data": "2027-01-01",
+  "secoes": [
+    {
+      "titulo": "O que um título pode revelar",
+      "paragrafos": [
+        "Imagine que uma padaria peça ao Claude ajuda para negociar com um fornecedor. Um título como “Renegociação de R$ 80 mil em dívidas” já revela o valor em discussão. O exemplo é fictício. O risco existe porque o Claude costuma criar os títulos automaticamente e pode repetir as palavras de quem fez o pedido.",
+        "Em 31 de dezembro de 2026, o Stock Analysis descreveu um registro do Claude Desktop que continha o título e o endereço de uma conversa, além do identificador da conta. O registro analisado pelo veículo não continha as mensagens.",
+        "Em comunicado consultado em 1º de janeiro de 2027, a Anthropic confirmou que enviou à Sift, sua fornecedora de prevenção a fraudes, títulos de conversas, projetos e artefatos. Alguns endereços de página também podiam incluir instruções preenchidas de antemão em um link."
+      ]
+    },
+    {
+      "titulo": "Por que o aviso também vale para equipes",
+      "paragrafos": [
+        "Quem conferiu o computador em dezembro pode se lembrar de outro caso. Entre os dias 15 e 27 daquele mês, a Anthropic testou uma ferramenta antifraude no Claude Desktop. Os planos Team e Enterprise ficaram fora daquele teste. O envio de títulos à Sift ocorreu separadamente e incluiu esses planos.",
+        "Para saber se o aviso se aplica à sua equipe, confira onde e quando cada pessoa usou o Claude. No caso do Claude Code, por exemplo, faz diferença se o acesso foi pelo navegador, pelo aplicativo ou pelo terminal."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Onde a equipe usou",
+          "Período indicado",
+          "O que a Anthropic informou"
+        ],
+        "linhas": [
+          [
+            "Claude na web ou no Desktop",
+            "Junho de 2024 a dezembro de 2026",
+            "Todos os planos entram no aviso. O modo de terceiros do Desktop ficou de fora."
+          ],
+          [
+            "Claude Code",
+            "Janeiro a maio de 2026 na web. Janeiro a dezembro de 2026 no Desktop.",
+            "O envio de títulos também ocorreu nesses dois ambientes. O uso pelo terminal ficou de fora."
+          ],
+          [
+            "Claude Duet",
+            "Setembro a dezembro de 2026",
+            "O aviso abrange tanto o navegador quanto o Claude Desktop."
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "O que conferir no celular e nas integrações",
+      "paragrafos": [
+        "No Android e no iPhone, a orientação é usar a versão 1.260709 ou posterior. A Anthropic alerta para um risco em versões lançadas entre setembro de 2025 e julho de 2026. Se o usuário autorizou o Claude a acessar a localização, a Sift pode ter recebido esse dado em alguns casos.",
+        "Para empresas que integram o Claude a um sistema próprio, há uma distinção importante. Segundo a Anthropic, as solicitações e respostas da API ficaram de fora. Já os endereços de páginas do Claude Console podiam conter buscas ou o começo de um pedido compartilhado pelo Playground.",
+        "Na revisão interna, registre o aplicativo, o plano e o período de uso. Se precisar comunicar o caso à equipe, evite copiar títulos confidenciais para a mensagem. A Anthropic afirma que trabalha com a Sift para apagar os dados e continua investigando. Até a consulta, não havia uma contagem de contas afetadas no Brasil."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Anthropic · Dados enviados à Sift, períodos e orientações em português",
+      "url": "https://support.claude.com/pt/articles/19350237-titulos-de-chat-e-dados-de-localizacao-compartilhados-erroneamente-com-nosso-provedor-de-prevencao-de-fraudes"
+    },
+    {
+      "nome": "Stock Analysis · Registro de envio de um título pelo Claude Desktop, 31 de dezembro de 2026",
+      "url": "https://stockanalysis.com/news/anthropic-claude-desktop-sift-chat-titles/"
+    },
+    {
+      "nome": "Anthropic · Alcance do teste antifraude de dezembro no Claude Desktop",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    }
+  ],
+  "verificacao": {
+    "primaria": {
+      "verificado": true,
+      "justificativa": "A Anthropic confirma o envio de títulos à Sift e discrimina os produtos, as exceções e as providências."
+    },
+    "contexto": {
+      "verificado": true,
+      "justificativa": "Os dois avisos da Anthropic distinguem o teste de dezembro do envio à Sift. Conferimos os períodos por aplicativo em 1º de janeiro de 2027."
+    },
+    "links": {
+      "verificado": true,
+      "justificativa": "Abrimos os dois avisos oficiais e a reportagem do Stock Analysis e conferimos os trechos que fundamentam a matéria."
+    },
+    "limites": {
+      "verificado": true,
+      "justificativa": "O valor da negociação é fictício. O alcance por plano não identifica contas individuais. A exclusão dos dados segue em andamento segundo a empresa."
+    },
+    "independente": {
+      "verificado": true,
+      "justificativa": "O Stock Analysis descreveu um registro com o título de uma conversa enviado à Sift. Esse caso corrobora o envio, mas não mede o total de pessoas afetadas."
+    }
+  },
+  "aprovado": true,
+  "publicadoEm": "2027-01-01T08:10:52-03:00"
+}
