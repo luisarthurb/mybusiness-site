@@ -1,0 +1,114 @@
+{
+  "slug": "sistema-para-cozinha-ficha-tecnica-ou-kds",
+  "tipo": "Comparativo",
+  "tema": "Gestão de cozinha",
+  "produto": "mypan",
+  "titulo": "Ficha técnica ou KDS? Dois testes para escolher um sistema de cozinha",
+  "pergunta": "Como decidir se um restaurante ou uma padaria precisa controlar melhor o custo das receitas ou organizar a fila de pedidos?",
+  "resumo": "Se o preço de um ingrediente mudou e você não sabe quanto custa a porção, comece pela ficha técnica. Se as comandas se perdem entre o salão e o delivery, teste um monitor de cozinha (KDS). Se os pedidos chegam em ordem e esperam pelo forno, confira a capacidade do equipamento antes de comprar uma tela.",
+  "data": "2027-01-02",
+  "secoes": [
+    {
+      "titulo": "Dois risotos na mesma bancada",
+      "paragrafos": [
+        "Às 12h10, a mesa 8 pede um risoto de cogumelos. Um minuto depois, entra outro pelo delivery. A cozinha prepara só um. No fim do turno, o gerente descobre que o fornecedor também subiu o preço do cogumelo. Nesse exemplo, um pedido ficou para trás e o custo da receita ficou desatualizado.",
+        "A disputa pela mesma bancada é comum entre os participantes de uma pesquisa da Abrasel encomendada pela 99Food. Em agosto de 2026, a entidade ouviu 1.710 empresários do setor de alimentação fora do lar no Brasil. Em 78% dos estabelecimentos pesquisados, a mesma linha de produção atendia salão e delivery. A amostra de associados da Abrasel não permite projetar o percentual para todo o setor.",
+        "Para descobrir qual problema resolver primeiro, leve uma receita de grande saída e duas comandas fictícias para a demonstração do sistema. Convide quem trabalha na cozinha a fazer os testes."
+      ],
+      "tabela": {
+        "cabecalho": [
+          "Sinal no turno",
+          "Onde conferir",
+          "O que observar"
+        ],
+        "linhas": [
+          [
+            "O insumo subiu",
+            "Ficha técnica",
+            "O custo por porção muda quando você atualiza o preço do quilo?"
+          ],
+          [
+            "Um pedido sumiu",
+            "Monitor de cozinha",
+            "As duas comandas aparecem com a origem de cada pedido?"
+          ],
+          [
+            "A fila parou",
+            "Bancada e equipamentos",
+            "Os pedidos já estão visíveis, mas aguardam uma boca de fogão ou um forno livre?"
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Teste 1. Acompanhe as duas comandas na tela",
+      "paragrafos": [
+        "KDS é a sigla de Kitchen Display System, uma tela que mostra os pedidos à cozinha. A Saipos, por exemplo, informa que seu monitor recebe pedidos do ponto de venda (PDV) e do autoatendimento. Peça para testar o caixa e o canal de delivery que você de fato usa.",
+        "Envie os dois risotos por canais diferentes e peça um deles sem queijo. Confira se a observação acompanha o prato certo. Marque o primeiro como pronto e verifique se o segundo continua na fila.",
+        "Anote a hora em que cada pedido entrou no caixa, apareceu na cozinha e começou a ser preparado. Se a comanda demora a aparecer, confira a integração. Se aparece na hora e espera dez minutos por uma boca de fogão livre, investigue o que ocupa o fogão nesse intervalo."
+      ]
+    },
+    {
+      "titulo": "Teste 2. Mude o preço do quilo e refaça a conta",
+      "paragrafos": [
+        "O guia da Abrasel inclui na ficha técnica o rendimento da receita, o preço dos ingredientes e o custo por porção. Em uma padaria, por exemplo, divida o custo dos ingredientes da fornada pelo número de pães que saíram em condição de venda.",
+        "Na simulação pública do MyPan, um risoto leva 150 g de cogumelos a R$ 40 o quilo. São R$ 6 de cogumelos e R$ 8,50 dos demais ingredientes. O prato soma R$ 14,50 em insumos.",
+        "Agora simule uma compra a R$ 48 o quilo. Os mesmos 150 g custam R$ 7,20 e o prato passa a R$ 15,70. A diferença é de R$ 1,20 por prato ou R$ 120 em 100 pratos. Dá para conferir a conta pelo lote inteiro. As 100 porções consomem 15 kg e cada quilo ficou R$ 8 mais caro.",
+        "Os valores são ilustrativos. A conta mantém o rendimento e os outros preços constantes e considera só ingredientes. Para estimar o lucro, ainda seria preciso descontar despesas como pessoal, energia e taxas de entrega."
+      ]
+    },
+    {
+      "titulo": "O que o MyPan prevê para o controle de custos",
+      "paragrafos": [
+        "Se uma planilha já reproduz a conta e a equipe consegue mantê-la atualizada, faça primeiro o teste das comandas. Se o problema é descobrir quais receitas ficaram mais caras a cada compra, vale avaliar uma ferramenta que reúna fichas, custos e estoque.",
+        "Essa é a proposta do Controle Interno do MyPan, produto da mesma equipe do My Business. Em 2 de janeiro de 2027, o sistema estava em desenvolvimento, sem data de lançamento. O botão abaixo leva à lista de interessados no acesso antecipado. A inscrição não abre uma conta. A inclusão de KDS e delivery ainda está em avaliação."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Abrasel · Pesquisa sobre a operação do delivery, encomendada pela 99Food",
+      "url": "https://rj.abrasel.com.br/noticias/noticias/aplicativos-geram-58-das-vendas-por-delivery-mas-operacao-fisica-dos-restaurantes-nao-acompanha-avanco-digital260921040142/"
+    },
+    {
+      "nome": "Abrasel · Como montar a ficha técnica de um restaurante",
+      "url": "https://pe.abrasel.com.br/noticias/noticias/ficha-tecnica-para-restaurantes-como-reduzir-desperdicios-e-aumentar-o-lucro/"
+    },
+    {
+      "nome": "Saipos · Como o monitor de cozinha recebe os pedidos",
+      "url": "https://saipos.com/sistema/restaurante/monitor-kds-para-restaurante"
+    },
+    {
+      "nome": "MyPan · Simulação de custo do risoto e funções em desenvolvimento",
+      "url": "https://www.mypan.com.br/"
+    },
+    {
+      "nome": "MyPan · Condições do acesso antecipado",
+      "url": "https://www.mypan.com.br/acesso-antecipado"
+    }
+  ],
+  "verificacao": {
+    "primaria": {
+      "verificado": true,
+      "justificativa": "Consultamos a pesquisa publicada pela Abrasel, a descrição do monitor pela Saipos e a simulação e as condições de acesso do MyPan."
+    },
+    "contexto": {
+      "verificado": true,
+      "justificativa": "A pesquisa de agosto de 2026 ouviu associados no Brasil. A comparação considera as páginas dos produtos consultadas em 2 de janeiro de 2027."
+    },
+    "links": {
+      "verificado": true,
+      "justificativa": "Abrimos as cinco fontes e verificamos que o botão do MyPan leva à página de acesso antecipado."
+    },
+    "limites": {
+      "verificado": true,
+      "justificativa": "Os pedidos e o reajuste são fictícios. As funções descritas pelos fornecedores não foram testadas em uma cozinha real. O texto identifica o vínculo com o MyPan."
+    },
+    "independente": {
+      "verificado": true,
+      "justificativa": "A redação recalculou o aumento por dois caminhos. Multiplicar R$ 1,20 por 100 porções ou R$ 8 por 15 kg leva aos mesmos R$ 120."
+    }
+  },
+  "aprovado": true,
+  "publicadoEm": "2027-01-02T08:30:03-03:00"
+}
